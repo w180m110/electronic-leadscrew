@@ -14,7 +14,13 @@ license statement [here](https://github.com/clough42/electronic-leadscrew/blob/m
 **Machine tools can be dangerous.**  This is especially true of machine tools that can move by themselves
 under the control of electronics and software.  You are responsible for your own safety.  Always assume
 that something could fail and cause the machine to move unexpectedly.  Keep clear of pinch points and 
-be ready to kill the power in an emergency.
+be ready to kill the power in an emergency.  Every machine should be equipped with an E-STOP circuit
+that cuts power to all motors in the event of an emergency.
+
+Every effort has been made to make this code (and the associated hardware) as safe as possible, but you
+are in control of its configuration and installation, and it will always be possible to use it in a way 
+that makes a machine move faster or slower than you expect, or start or stop suddenly.  You are welcome 
+to utilize this code on your own machines and in your own projects, but you are proceeding at your own risk.
 
 ## Latest Version
 
